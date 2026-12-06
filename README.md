@@ -36,7 +36,7 @@ Arabic (native) · English (professional)
 Open to Odoo developer roles and freelance / consulting projects. Feel free to reach out any way you like:
 
 [![Email](https://img.shields.io/badge/Email-ashrfalsy58%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ashrfalsy58@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Message%20me-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraf-mohamed-2272052b3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Message%20me-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashrafelseidy/)
 [![Telegram](https://img.shields.io/badge/Telegram-@ashrafelseidy-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ashrafelseidy)
 
 - 📧 **Email:** ashrfalsy58@gmail.com
