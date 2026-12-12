@@ -14,8 +14,8 @@ I build, customize and upgrade Odoo ERP systems for real business clients, with 
 
 ## 🧩 Featured work
 
-- **[Ashraf Restaurant Management](https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant)**: my own module on the Odoo Apps Store (Odoo 18 Community), also upgraded and tested on Odoo 19 and 20
-- **Bilingual Invoice (Arabic / English)** for Odoo 19 and 20, with the amount in words in both languages
+- **Ashraf Restaurant Management** ($79, Odoo Apps Store): a fully automated restaurant flow, order to kitchen, automatic purchase requests on stock shortage, and on payment the stock is deducted, the invoice posted and the payment registered. [Odoo 18](https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant) · [Odoo 19](https://apps.odoo.com/apps/modules/19.0/ashraf_restaurant) · [Odoo 20](https://apps.odoo.com/apps/modules/20.0/ashraf_restaurant)
+- **Bilingual Invoice (Arabic / English)** ($25, Odoo Apps Store): Arabic and English side by side, the right document title, amount in words in both languages, tax breakdown and a QR code. [Odoo 18](https://apps.odoo.com/apps/modules/18.0/ashraf_bilingual_invoice) · [Odoo 19](https://apps.odoo.com/apps/modules/19.0/ashraf_bilingual_invoice) · [Odoo 20](https://apps.odoo.com/apps/modules/20.0/ashraf_bilingual_invoice)
 - More details and screenshots on my portfolio: https://ashraf2113.github.io
 
 ## 🛠️ Tech Stack
