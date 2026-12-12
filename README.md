@@ -8,9 +8,15 @@ I build, customize and upgrade Odoo ERP systems for real business clients, with 
 
 - **Odoo Migration & Version Upgrades:** full project upgrades and downgrades across Odoo versions, built on a deep understanding of framework changes between releases
 - **Odoo Customization:** backend development, custom PDF reports (QWeb), and screen/view customization
-- **Server Setup:** local and production-ready Odoo environments (Odoo.sh & on-premise), up and running in under an hour
+- **Server Setup:** local and production-ready Odoo environments (Odoo.sh & on-premise), set up quickly, cleanly and documented
 - **Parallel Development:** managing multiple concurrent tasks on the same project with Git Worktrees
 - **AI-Assisted Development:** using AI tools to speed up coding, debugging and migration work
+
+## 🧩 Featured work
+
+- **[Ashraf Restaurant Management](https://apps.odoo.com/apps/modules/18.0/ashraf_restaurant)**: my own module on the Odoo Apps Store (Odoo 18 Community), also upgraded and tested on Odoo 19 and 20
+- **Bilingual Invoice (Arabic / English)** for Odoo 19 and 20, with the amount in words in both languages
+- More details and screenshots on my portfolio: https://ashraf2113.github.io
 
 ## 🛠️ Tech Stack
 
