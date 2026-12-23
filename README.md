@@ -1,5 +1,9 @@
 # Hi, I'm Ashraf Elseidy 👋
 
+[![BTCO Certified by Odoo](https://img.shields.io/badge/%F0%9F%8E%93%20BTCO%20Certified-Odoo%20Middle%20East%20%C2%B7%20Feb%202026-714B67?style=for-the-badge)](https://ashraf2113.github.io/assets/btco-certificate.png)
+
+🎓 **Odoo Backend Technical Consultant Onboarding (BTCO)**, certified by Odoo Middle East · [view certificate](https://ashraf2113.github.io/assets/btco-certificate.png)
+
 **Odoo Developer** at Takamol for Information Systems (Official Odoo Partner) · Cairo, Egypt
 
 I build, customize and upgrade Odoo ERP systems for real business clients, with a strong focus on clean, maintainable code and fast delivery.
@@ -31,7 +35,7 @@ I build, customize and upgrade Odoo ERP systems for real business clients, with 
 
 ## 🎓 Certification
 
-- **Odoo Backend Technical Consultant Onboarding (BTCO)**, Odoo Middle East, Feb 2026
+- **Odoo Backend Technical Consultant Onboarding (BTCO)**, Odoo Middle East, Feb 2026 · [certificate](https://ashraf2113.github.io/assets/btco-certificate.png)
 
 ## 🌍 Languages
 
