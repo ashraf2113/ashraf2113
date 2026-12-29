@@ -4,14 +4,14 @@
 
 🎓 **Odoo Backend Technical Consultant Onboarding (BTCO)**, certified by Odoo Middle East · [view certificate](https://ashraf2113.github.io/assets/btco-certificate.png)
 
-**Odoo Developer** at Takamol for Information Systems (Official Odoo Partner) · Cairo, Egypt
+**Odoo Developer** with nearly 3 years at Takamol for Information Systems, an official Odoo Partner company · Cairo, Egypt
 
 I build, customize and upgrade Odoo ERP systems for real business clients, with a strong focus on clean, maintainable code and fast delivery.
 
 ## 🔹 What I do
 
-- **Odoo Migration & Version Upgrades:** full project upgrades and downgrades across Odoo versions, built on a deep understanding of framework changes between releases
-- **Odoo Customization:** backend development, custom PDF reports (QWeb), and screen/view customization
+- **Odoo Migration & Version Upgrades:** full project upgrades and downgrades across Odoo 15 to 20, cutting a full project upgrade from about a week to 3.5 days through a deep understanding of framework changes between releases
+- **Odoo Customization:** 300+ customizations so far: backend development, custom modules, PDF reports (QWeb), and screen/view changes
 - **Server Setup:** local and production-ready Odoo environments (Odoo.sh & on-premise), set up quickly, cleanly and documented
 - **Parallel Development:** managing multiple concurrent tasks on the same project with Git Worktrees
 - **AI-Assisted Development:** using AI tools to speed up coding, debugging and migration work
