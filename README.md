@@ -10,7 +10,7 @@ I build, customize and upgrade Odoo ERP systems for real business clients, with 
 
 ## 🔹 What I do
 
-- **Odoo Migration & Version Upgrades:** full project upgrades and downgrades across Odoo 15 to 20, cutting a full project upgrade from about a week to 3.5 days through a deep understanding of framework changes between releases
+- **Odoo Migration & Version Upgrades:** full project upgrades and downgrades across Odoo 15 to 20, completing a full project upgrade in about 3.5 days through a deep understanding of framework changes between releases
 - **Odoo Customization:** 300+ customizations so far: backend development, custom modules, PDF reports (QWeb), and screen/view changes
 - **Server Setup:** local and production-ready Odoo environments (Odoo.sh & on-premise), set up quickly, cleanly and documented
 - **Parallel Development:** managing multiple concurrent tasks on the same project with Git Worktrees
